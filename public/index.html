@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voice Call - Step 4</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Voice Call</h1>
+    <div class="card">
+      <div class="user-input">
+        <label for="userId">Enter your ID (1 or 2):</label>
+        <input type="number" id="userId" min="1" max="2" placeholder="1 or 2">
+        <button id="connectBtn">Connect</button>
+      </div>
+      <div id="statusArea" class="hidden">
+        <p id="selfId"></p>
+        <p id="otherStatus"></p>
+        <div id="callControls" class="hidden">
+          <button id="callBtn">Call User ?</button>
+          <div id="incomingCallUI" class="hidden">
+            <button id="answerBtn" class="answer">Answer</button>
+            <button id="rejectBtn" class="reject">Reject</button>
+          </div>
+          <button id="muteBtn" class="hidden">Mute</button>
+          <button id="endCallBtn" class="hidden">End Call</button>
+        </div>
+        <p id="callStatus" class="call-status"></p>
+        <p id="callTimer" class="call-timer hidden">00:00</p>
+        <p id="errorMsg" class="error"></p>
+      </div>
+    </div>
+  </div>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
